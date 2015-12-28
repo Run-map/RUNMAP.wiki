@@ -1,8 +1,8 @@
-![](http://i4.tietuku.com/6dfb42867e0957f0.png)
+![](http://i4.tietuku.com/ed35fd748498b6c8t.jpg)
 
 [调查问卷](https://jinshuju.net/f/T85Nps)
 
-名称：**跑·图**
+名称：**跑图**
 
 *生活中的每一次遇见 都是最美丽的意外，期待行走途中每一次邂逅*
 
@@ -180,7 +180,7 @@
         + DAY6：预发布
         + DAY7：迭代
 
-
+![](http://i4.tietuku.com/722e470d506e26aes.jpg)
 
 参考
 
